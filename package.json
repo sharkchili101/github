@@ -26,6 +26,9 @@
   "license": "AGPL-3.0-or-later",
   "private": true,
   "scripts": {
+      "build": "wrangler deploy --dry-run --outdir=dist",
+  "deploy": "wrangler deploy",
+  "dev": "wrangler dev",
     "commitlint": "commitlint --last --verbose",
     "commitmsg": "commitlint --edit",
     "deploy": "wrangler deploy",
